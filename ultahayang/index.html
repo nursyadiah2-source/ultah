@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Gift For You ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Menggunakan Google Fonts agar tulisan estetik seperti tulisan tangan -->
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- BACKGROUND MUSIC -->
+    <!-- Lagu romantis instrumen (bisa kamu ganti link .mp3 lainnya jika mau) -->
+    <audio id="bg-music" src="https://open.spotify.com/track/3OPynXJaWInh7I9L9xIh7i?si=8oEEAfR1QbOPf1K_qbNtfA&utm_source=copy-link" loop></audio>
+
+    <div class="container">
+        
+        <!-- ================= HALAMAN 1: ENVELOPE ================= -->
+        <section id="page-1" class="page active">
+            <h1 class="title-handwritten">hey babe!</h1>
+            
+            <div class="envelope-wrapper" id="envelope-btn">
+                <div class="envelope">
+                    <div class="heart-tag">❤️</div>
+                </div>
+            </div>
+            
+            <p class="sub-handwritten">you've got new emails</p>
+        </section>
+
+        <!-- ================= HALAMAN 2: THE LETTER ================= -->
+        <section id="page-2" class="page hidden">
+            <div class="letter-card">
+                <div class="letter-header">
+                    <p><strong>From:</strong> Your Favorite Person</p>
+                    <p><strong>To:</strong> My Favorite Human ❤️</p>
+                </div>
+                <div class="letter-body">
+                    <p class="message-label">Message:</p>
+                    <p class="message-text">There's something I've been wanting to tell you for a while</p>
+                    <p class="message-text">Mungkin ini cuman surat sederhana, tapi every single word comes straight from my heart</p>
+                    <p class="message-text">So... will you read it until the end?</p>
+                </div>
+                <button id="see-attachment-btn" class="attachment-link">see attachment</button>
+            </div>
+        </section>
+
+        <!-- ================= HALAMAN 3: SURPRISE ================= -->
+        <section id="page-3" class="page hidden red-bg">
+            <div class="surprise-content">
+                <!-- Foto Pacar & Dekorasi -->
+                <div class="photo-container">
+                    <div class="party-hat">🎉</div>
+                    <img src="../image/photo.jpeg" alt="My Love" class="profile-img">
+                    <div class="cake-sticker">🎂</div>
+                </div>
+
+                <h2 class="birthday-title">Happy Birthday, my love.</h2>
+                
+                <div class="love-letter">
+                    <p>
+                        Happy birhday, sayang!
+                    </p>
+                    <p>
+                        If you're reading this, it means you've opened this little letter that I wrote just for you. Maybe these words aren't perfect, but every sentence comes from the deepest part of my heart.
+                    </p>
+                    <p>
+                       Thank you for being someone who has brought so much warmth into my life. 
+                        Entah kamu sadar atau tidak, kehadiranmu selalu berhasil membuat hari-hariku terasa lebih indah, bahkan lewat hal-hal kecil yang mungkin terlihat sederhana.
+                    </p>
+                    <p> 
+                        Meeting vou is one of the best things that has ever happened to me. 
+                        Thank you for every laugh, every conversation, every moment we've shared together. You make me feel safe, appreciated, and understood in ways I never expected.
+                    </p>
+                    <P>
+                        Aku nggak tahu apa yang akan terjadi di masa depan, but if there's one thing I'm sure about, 
+                        it's that l' always be grateful for every memory we've created and every feling you've given me.
+                    </P>
+                    <p>
+                        I hope life alwyas gives you reasons to smile, and if someday you ever doubt yourself, 
+                        come back to this letter and remember that there will always be someone who believes in you with all their heart.
+                    </p>
+                    <p>
+                        Thank you for being you, and thank you for existing
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
